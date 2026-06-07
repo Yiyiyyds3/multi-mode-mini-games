@@ -1,0 +1,97 @@
+{ 
+    "pages": [ 
+        { 
+            "path": "pages/index/index", 
+            "style": { 
+                "navigationBarTitleText": "首页", 
+                "navigationBarRightButton": { 
+                    "text": "排行榜", 
+                    "fontSize": "14px", 
+                    "color": "#007aff" 
+                } 
+            } 
+        }, 
+        { 
+            "path": "pages/leaderboard/leaderboard", 
+            "style": { 
+                "navigationBarTitleText": "排行榜" 
+            } 
+        },
+        {
+        	"path" : "pages/tetris/tetris",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "俄罗斯方块"
+        	}
+        },
+        {
+        	"path" : "pages/concentration/concentration",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "记忆崩坏"
+        	}
+        },
+        {
+        	"path" : "pages/quiz/quiz",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "智能答题"
+        	}
+        },
+        {
+        	"path" : "pages/game2048/game2048",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "2048游戏"
+        	}
+        },
+        {
+        	"path" : "pages/happy-elimination/happy-elimination",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "开心消消乐"
+        	}
+        },
+        {
+        	"path" : "pages/profile/profile",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "个人中心"
+        	}
+        },
+        {
+        	"path" : "pages/achievements/achievements",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "成就"
+        	}
+        },
+        {
+        	"path" : "pages/login/login",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "登录"
+        	}
+        },
+        {
+        	"path" : "pages/register/register",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "注册"
+        	}
+        },
+        {
+        	"path" : "pages/records/records",
+        	"style" : 
+        	{
+        		"navigationBarTitleText" : "游戏记录"
+        	}
+        }
+    ], 
+    "globalStyle": { 
+        "navigationBarTextStyle": "black", 
+        "navigationBarBackgroundColor": "#F8F8F8", 
+        "backgroundColor": "#F8F8F8" 
+    }, 
+    "uniIdRouter": {} 
+}
